@@ -1,0 +1,17 @@
+test_01_registro_activo (test_app.Tests.test_01_registro_activo) ... ok
+test_02_duplicado (test_app.Tests.test_02_duplicado) ... ok
+test_03_campo_vacio (test_app.Tests.test_03_campo_vacio) ... ok
+test_04_crear_orden (test_app.Tests.test_04_crear_orden) ... ok
+test_05_activo_inexistente (test_app.Tests.test_05_activo_inexistente) ... ok
+test_06_fecha_invalida (test_app.Tests.test_06_fecha_invalida) ... ok
+test_07_actualizar (test_app.Tests.test_07_actualizar) ... ok
+test_08_filtrar (test_app.Tests.test_08_filtrar) ... ok
+test_09_persistencia (test_app.Tests.test_09_persistencia) ... ok
+test_10_escape (test_app.Tests.test_10_escape) ... ok
+test_11_estado_invalido (test_app.Tests.test_11_estado_invalido) ... ok
+test_12_vencidas (test_app.Tests.test_12_vencidas) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.024s
+
+OK
